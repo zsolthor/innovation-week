@@ -21,9 +21,9 @@ try {
         throw 'QA_INNOVATION_COMPILE_FAILED'
     }
     $cases = @(
-        @{ Input = @('4','7','3','4','75'); Expected = @('4 + 7 = 11', 'area: 12', '66[.,]00', '75 minutes is equal to 1 hours and 15 minutes') },
-        @{ Input = @('0','0','1','1','0'); Expected = @('0 + 0 = 0', 'area: 1', '5[.,]50', '0 minutes is equal to 0 hours and 0 minutes') },
-        @{ Input = @('-5','2','10','10','120'); Expected = @('-5 + 2 = -3', 'area: 100', '550[.,]00', '120 minutes is equal to 2 hours and 0 minutes') }
+        @{ Input = @('4','7','3','4','75'); Expected = @('4 \+ 7 = 11', 'area: 12', '66[.,]00', '75 minutes is equal to 1 hours and 15 minutes') },
+        @{ Input = @('0','0','1','1','0'); Expected = @('0 \+ 0 = 0', 'area: 1', '5[.,]50', '0 minutes is equal to 0 hours and 0 minutes') },
+        @{ Input = @('-5','2','10','10','120'); Expected = @('-5 \+ 2 = -3', 'area: 100', '550[.,]00', '120 minutes is equal to 2 hours and 0 minutes') }
     )
     $assertions = 0
     foreach ($case in $cases) {
